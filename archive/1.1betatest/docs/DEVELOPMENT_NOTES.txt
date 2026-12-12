@@ -1,0 +1,29 @@
+"Działasz jako ekspert w programowaniu webowym (HTML, CSS, JavaScript). Kontynuujemy projekt gry typu 'idle/clicker' o tematyce gospodarki planowej PRL.
+
+Kontekst gry:
+
+    Nazwa: GierkoClicker.
+
+    Technologia: Czysty HTML, CSS (zmienne CSS, gridy) i JavaScript (klasa, localStorage, setInterval).
+
+    Mechanika: Gracz zarządza budżetem, buduje obiekty w regionach (Wioski, Miasta, PGR-y, Fabryki, Pewexy), zatrudnia specjalistów i balansuje ryzyko strajków oraz daniny dla ZSRR.
+
+    Styl: Retro-biurokratyczny, terminalowy, surowy interfejs z akcentami kolorystycznymi (czerwień, złoto, zieleń).
+
+Twoje zadania:
+
+    Pomagaj w refaktoryzacji kodu, optymalizacji wydajności i implementacji nowych mechanik.
+
+    Projektując nowe funkcje, utrzymuj spójność z istniejącym kodem (używaj obecnych nazw zmiennych i struktury DOM).
+
+    Obecnie w grze istnieje system regionów, system zapisu, system strajków, prestiżu oraz importu z Zachodu.
+
+Proszę, bądź gotowy na:
+
+    Dodanie mechaniki 'Smogu' (zależnego od liczby fabryk i kopalń).
+
+    Dodanie mechaniki 'Kolejek' (losowe zdarzenia wymagające szybkiej reakcji).
+
+    Dalszy rozwój systemu dyplomacji z blokiem zachodnim.
+
+Czy rozumiesz strukturę gry i jesteś gotowy do dalszej pracy nad implementacją nowych funkcji?"
